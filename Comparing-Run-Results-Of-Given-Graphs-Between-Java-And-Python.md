@@ -4,6 +4,11 @@
 
 **Computer specifications where tests were performed:** Lenovo V14-IIL, Intel Core i5-1035G, 14.0 1920x1080 14.0 FHD, Windows 10 Pro 64, 4.0GB, 1x512GB SSD PCI e NVMe.
 
+ [link for files tests](https://drive.google.com/file/d/1I_6SLl5c3PbxGHZwom5lz2l6AiYsycYv/view?usp=sharing)
+
+ [link for more files tests](https://github.com/eynavbe/OOP_Ex3_python/tree/main/Ex3/data)
+
+
 |                | Load and save  |                |shortest_Path 	|                | 	     TSP      |                |  centerPoint   |                |
 |     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |
 |                | python         | java           | python         | java           | python         | java           | python         | java           |
@@ -18,5 +23,7 @@
 |10,000Nodes     |580 ms          |842 ms          |3 sec 725 ms    |550 ms          |48 sec 337 ms   |3 sec 10 ms	   |-               |	-              |
 |100,000Nodes    |21 sec 810 ms   |13 sec 767 ms   |7 min 4 sec	    |44 sec          |-	              |-	             |    -           |-	             |
 |millionNodes    |14 sec 130 ms   |14 sec 24 ms    |      -   	    |200 ms          | 	 -            |-	             |    -           |-	             |           
+
+
 
 ![compare_result](https://user-images.githubusercontent.com/93534494/147481581-1b93953f-c150-4a76-bdca-9e3f74dce9e8.png)
